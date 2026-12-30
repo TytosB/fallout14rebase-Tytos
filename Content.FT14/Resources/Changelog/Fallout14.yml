@@ -332,3 +332,98 @@ Entries:
   id: 9
   time: '2026-12-24T02:55:17.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/255
+- author: hobolyra
+  changes:
+    - type: Fix
+      message: Vault cryogenics added back to the game and fixed
+    - type: Add
+      message: Readded Cryonex, Cryzine, Traumazine, and Toxazine
+  id: 10
+  time: '2026-12-29T01:40:18.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/269
+- author: hobolyra
+  changes:
+    - type: Add
+      message: limbs once again added to the medical biofabricator
+  id: 11
+  time: '2026-12-29T01:41:11.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/297
+- author: UselessAndNeedy
+  changes:
+    - type: Tweak
+      message: >-
+        Replaced Station Map in loadout with Wendover map. Reduced its cost to
+        zero for new players.
+    - type: Tweak
+      message: Replaced Emergency Medipen in loadout with Antidote Syringe.
+    - type: Remove
+      message: Removed Space Medipen from loadouts.
+    - type: Remove
+      message: Removed pAIs from loadouts.
+  id: 12
+  time: '2026-12-29T02:26:11.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/353
+- author: Enkidienne
+  changes:
+    - type: Add
+      message: Mortars to the NCR and legion
+  id: 13
+  time: '2026-12-29T02:35:24.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/307
+- author: Davisrocket
+  changes:
+    - type: Tweak
+      message: Fertilizer Now 0.6 chance per 1u to increase growth cycle
+    - type: Tweak
+      message: >-
+        Plant Cycles drastically reduced to produce/grow F14 crops, while also
+        keeping re-harvestable plant cycles low
+  id: 14
+  time: '2026-12-29T02:36:00.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/253
+- author: hobolyra
+  changes:
+    - type: Add
+      message: Nutrivend now in vault hydroponics bay
+    - type: Add
+      message: ATM to vault
+    - type: Remove
+      message: Enclave IDs from vault salvage dungeon
+    - type: Remove
+      message: External access panel to vault gate
+    - type: Add
+      message: 10h timelocks to vault security, courier, and researcher rolls.
+    - type: Tweak
+      message: >-
+        Vault chem crate restored to three chems after medical update broke this
+        a while ago
+    - type: Add
+      message: A lonely bar stool outside vault for waiting
+  id: 15
+  time: '2026-12-29T02:37:50.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/334
+- author: Tytos
+  changes:
+    - type: Add
+      message: wall
+  id: 16
+  time: '2026-12-29T02:40:24.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/315
+- author: Davisrocket
+  changes:
+    - type: Add
+      message: >-
+        Adds 3 Enclave C-27 Armors (Heavy, Medium, Light) and ASRS Availability
+        to them
+  id: 17
+  time: '2026-12-29T02:41:05.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/262
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        PERM DELETE on faction terminal databases works again, and a few other
+        things abt it. https://github.com/fallout14/fallout14rebase/issues/370
+  id: 18
+  time: '2026-12-30T00:30:38.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/371
