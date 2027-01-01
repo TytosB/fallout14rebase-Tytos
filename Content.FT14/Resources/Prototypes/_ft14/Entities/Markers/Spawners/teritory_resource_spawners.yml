@@ -111,7 +111,7 @@
       state: blue
   - type: Marker
   - type: FactionBaseSpawner
-    faction: FollowersOfTheApocalypse
+    faction: Followers
 
 - type: entity
   id: FactionBaseSpawnerGreatKhans
