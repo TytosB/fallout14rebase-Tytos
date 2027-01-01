@@ -22,7 +22,7 @@
     Vault: "#170bee"
     Tribal: "#e6f609"
     Followers: "#eaf2f3"
-    Eighties: "#f6a511"
+    Eighties: "#fb9300"
     GreatKhans: "#9B1C1C" # #Cythisiax Added
   # #Cythisiax Added - named places drawn as small labels on every map, positions in world tiles
   landmarks:
@@ -361,5 +361,5 @@
     Vault: "#170bee"
     Tribal: "#e6f609"
     Followers: "#eaf2f3"
-    Eighties: "#f6a511"
+    Eighties: "#fb9300"
     GreatKhans: "#9B1C1C" # #Cythisiax Added
