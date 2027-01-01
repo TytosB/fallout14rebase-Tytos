@@ -58,6 +58,9 @@
   - name: the Legion castrum
     bounds: "161,216,234,290"
     homeOf: CaesarLegion
+    spawns:
+    - proto: N14IronOre
+      amount: 5
   - name: the Town of Bazaar
     bounds: "-107,-148,-36,-105"
     homeOf: Townsfolk
